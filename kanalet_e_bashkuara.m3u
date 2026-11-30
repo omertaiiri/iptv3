@@ -1,0 +1,565 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="RTK1.ch" tvg-name="AL: RTK" tvg-logo="http://84.22.62.251:8822/LOGO/rtk.png" group-title="ALL",AL: RTK
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/1
+#EXTINF:-1 tvg-id="RTV.21.al" tvg-name="AL: RTV 21 HD" tvg-logo="http://84.22.62.251:8822/LOGO/rtv-21-hd.png" group-title="ALL",AL: RTV 21 HD
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/2
+#EXTINF:-1 tvg-id="KTV.al" tvg-name="AL: KTV" tvg-logo="http://84.22.62.251:8822/LOGO/ktv-hd.png" group-title="ALL",AL: KTV
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/3
+#EXTINF:-1 tvg-id="Klan.Kosova.al" tvg-name="AL: Klan Kosova" tvg-logo="http://84.22.62.251:8822/LOGO/klan-kosova.png" group-title="ALL",AL: Klan Kosova
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/4
+#EXTINF:-1 tvg-id="Alsat.M.al" tvg-name="AL: Alsat M" tvg-logo="http://84.22.62.251:8822/LOGO/alsat-m.png" group-title="ALL",AL: Alsat M
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/5
+#EXTINF:-1 tvg-id="TV.Klan.ch" tvg-name="AL: Klan TV HD" tvg-logo="http://84.22.62.251:8822/LOGO/tv-klan.png" group-title="ALL",AL: Klan TV HD
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/6
+#EXTINF:-1 tvg-id="TOP.Channel.al" tvg-name="AL: Top Channel HD" tvg-logo="http://84.22.62.251:8822/LOGO/top-channel.png" group-title="ALL",AL: Top Channel HD
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/7
+#EXTINF:-1 tvg-id="T7.al" tvg-name="AL: T7 HD" tvg-logo="http://84.22.62.251:8822/LOGO/tv-7.png" group-title="ALL",AL: T7 HD
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/8
+#EXTINF:-1 tvg-id="DTV.al" tvg-name="AL:DTV" tvg-logo="http://84.22.62.251:8822/LOGO/dtv-al.png" group-title="ALL",AL:DTV
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/464
+#EXTINF:-1 tvg-id="Kanal.10.al" tvg-name="AL: Kanal 10" tvg-logo="http://84.22.62.251:8822/LOGO/kanal-10.png" group-title="ALL",AL: Kanal 10
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/10
+#EXTINF:-1 tvg-id="TOP.News.al" tvg-name="AL: Top News" tvg-logo="http://84.22.62.251:8822/LOGO/top-news.png" group-title="ALL",AL: Top News
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/13
+#EXTINF:-1 tvg-id="TV.Dukagjini.al" tvg-name="AL: TV Dukagjini" tvg-logo="http://84.22.62.251:8822/LOGO/dukagjini-tv.png" group-title="ALL",AL: TV Dukagjini
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/11
+#EXTINF:-1 tvg-id="ATV.al" tvg-name="AL: ATV" tvg-logo="http://84.22.62.251:8822/LOGO/atv-al.png" group-title="ALL",AL: ATV
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/233
+#EXTINF:-1 tvg-id="TeVe.1.al" tvg-name="AL:Tëvë 1" tvg-logo="http://84.22.62.251:8822/LOGO/teve-1.png" group-title="ALL",AL:Tëvë 1
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/355
+#EXTINF:-1 tvg-id="" tvg-name="AL: TV Dielli" tvg-logo="http://84.22.62.251:8822/LOGO/dielli-tv.png" group-title="ALL",AL: TV Dielli
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/9
+#EXTINF:-1 tvg-id="Arta.News.ch" tvg-name="AL: Arta News HD" tvg-logo="http://84.22.62.251:8822/LOGO/arta-hd.png" group-title="ALL",AL: Arta News HD
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/12
+#EXTINF:-1 tvg-id="Klan.News.al" tvg-name="AL: Klan News" tvg-logo="http://84.22.62.251:8822/LOGO/klan-news-al.png" group-title="ALL",AL: Klan News
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/373
+#EXTINF:-1 tvg-id="NEWS.24.in" tvg-name="AL: News 24" tvg-logo="http://84.22.62.251:8822/LOGO/news24-al.png" group-title="ALL",AL: News 24
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/374
+#EXTINF:-1 tvg-id="Euronews.Albania.al" tvg-name="AL: EuroNews Albania" tvg-logo="http://84.22.62.251:8822/LOGO/euro-news-albania.png" group-title="ALL",AL: EuroNews Albania
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/184
+#EXTINF:-1 tvg-id="Report TV" tvg-name="AL: ReportTV" tvg-logo="http://84.22.62.251:8822/LOGO/report-tv.png" group-title="ALL",AL: ReportTV
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/325
+#EXTINF:-1 tvg-id="TV.Mitrovica.al" tvg-name="AL: TV Mitrovica" tvg-logo="http://84.22.62.251:8822/LOGO/mitrovica-tv.png" group-title="ALL",AL: TV Mitrovica
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/298
+#EXTINF:-1 tvg-id="Peace.TV.al" tvg-name="AL: Peace TV" tvg-logo="http://84.22.62.251:8822/LOGO/peace-tv.png" group-title="ALL",AL: Peace TV
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/234
+#EXTINF:-1 tvg-id="RTI.al" tvg-name="AL:RTI Islam" tvg-logo="http://84.22.62.251:8822/LOGO/rti-islam.png" group-title="ALL",AL:RTI Islam
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/316
+#EXTINF:-1 tvg-id="TV.Besa.al" tvg-name="AL:Besa Tv" tvg-logo="http://84.22.62.251:8822/LOGO/besa-tv.png" group-title="ALL",AL:Besa Tv
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/438
+#EXTINF:-1 tvg-id="3.Plus.al" tvg-name="AL: 3 Plus" tvg-logo="http://84.22.62.251:8822/LOGO/3-plus.png" group-title="ALL",AL: 3 Plus
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/14
+#EXTINF:-1 tvg-id="Vizion.+.HD.al" tvg-name="AL: Vizion Plus" tvg-logo="http://84.22.62.251:8822/LOGO/vision-plus-hd.png" group-title="ALL",AL: Vizion Plus
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/50
+#EXTINF:-1 tvg-id="KanalD.Drama.al" tvg-name="AL: KanalD Drama" tvg-logo="http://84.22.62.251:8822/LOGO/kanal-d-drama.png" group-title="ALL",AL: KanalD Drama
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/202
+#EXTINF:-1 tvg-id="Klan.Plus.al" tvg-name="AL: Klan Plus HD" tvg-logo="http://84.22.62.251:8822/LOGO/klan-plus.png" group-title="ALL",AL: Klan Plus HD
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/79
+#EXTINF:-1 tvg-id="Tring.Tring.al" tvg-name="AL: Tring Tring" tvg-logo="http://84.22.62.251:8822/LOGO/tring-tring.png" group-title="ALL",AL: Tring Tring
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/15
+#EXTINF:-1 tvg-id="Tring.Kids.al" tvg-name="AL: Tring Kids" tvg-logo="http://84.22.62.251:8822/LOGO/tring-kids.png" group-title="ALL",AL: Tring Kids
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/16
+#EXTINF:-1 tvg-id="TIP.TV.al" tvg-name="AL:Tring TIP TV" tvg-logo="http://84.22.62.251:8822/LOGO/tip-tv.png" group-title="ALL",AL:Tring TIP TV
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/437
+#EXTINF:-1 tvg-id="Sofia.al" tvg-name="AL: Sofia" tvg-logo="http://84.22.62.251:8822/LOGO/digi-sofia.png" group-title="ALL",AL: Sofia
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/17
+#EXTINF:-1 tvg-id="Bang.Bang.al" tvg-name="AL: Bang Bang" tvg-logo="http://84.22.62.251:8822/LOGO/bang-bang.png" group-title="ALL",AL: Bang Bang
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/18
+#EXTINF:-1 tvg-id="Cufo.al" tvg-name="AL: Cufo" tvg-logo="http://84.22.62.251:8822/LOGO/cufo-tv.png" group-title="ALL",AL: Cufo
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/19
+#EXTINF:-1 tvg-id="BabyTV.ba" tvg-name="AL: Baby TV" tvg-logo="http://84.22.62.251:8822/LOGO/baby-tv.png" group-title="ALL",AL: Baby TV
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/20
+#EXTINF:-1 tvg-id="Prince.Kids.al" tvg-name="AL: Prince Kids" tvg-logo="http://84.22.62.251:8822/LOGO/prince-kids.png" group-title="ALL",AL: Prince Kids
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/21
+#EXTINF:-1 tvg-id="Tao.Tao.al" tvg-name="AL:TaoTao" tvg-logo="http://84.22.62.251:8822/LOGO/tao-tao.png" group-title="ALL",AL:TaoTao
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/461
+#EXTINF:-1 tvg-id="" tvg-name="AL: Art Kids 1" tvg-logo="http://84.22.62.251:8822/LOGO/art-kids-1.png" group-title="ALL",AL: Art Kids 1
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/178
+#EXTINF:-1 tvg-id="" tvg-name="AL:Pro 1" tvg-logo="http://iptv3.kbc.al/logo2/pro1.png" group-title="ALL",AL:Pro 1
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/660
+#EXTINF:-1 tvg-id="EXP.Shkence.al" tvg-name="AL: EXP Shkence" tvg-logo="http://84.22.62.251:8822/LOGO/explorer-shkence.png" group-title="ALL",AL: EXP Shkence
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/22
+#EXTINF:-1 tvg-id="Explorer Natyra" tvg-name="AL: EXP Natyra" tvg-logo="http://84.22.62.251:8822/LOGO/explorer-natyra.png" group-title="ALL",AL: EXP Natyra
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/23
+#EXTINF:-1 tvg-id="EXP.Histori.al" tvg-name="AL: EXP Histori" tvg-logo="http://84.22.62.251:8822/LOGO/explorer-histori.png" group-title="ALL",AL: EXP Histori
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/24
+#EXTINF:-1 tvg-id="Art Doku 1" tvg-name="AL: ART Doku 1" tvg-logo="http://84.22.62.251:8822/LOGO/art-doku-1.png" group-title="ALL",AL: ART Doku 1
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/36
+#EXTINF:-1 tvg-id="Art Doku 2" tvg-name="AL: ART Doku 2" tvg-logo="http://84.22.62.251:8822/LOGO/art-doku-2.png" group-title="ALL",AL: ART Doku 2
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/37
+#EXTINF:-1 tvg-id="" tvg-name="AL:ID Discovery" tvg-logo="http://84.22.62.251:8822/LOGO/id-discovery.png" group-title="ALL",AL:ID Discovery
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/442
+#EXTINF:-1 tvg-id="Film.Aksion.al" tvg-name="AL: Film Aksion" tvg-logo="http://84.22.62.251:8822/LOGO/film-aksion.png" group-title="ALL",AL: Film Aksion
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/25
+#EXTINF:-1 tvg-id="Film.Hits.HD.al" tvg-name="AL: Film Hits" tvg-logo="http://84.22.62.251:8822/LOGO/film-hits.png" group-title="ALL",AL: Film Hits
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/26
+#EXTINF:-1 tvg-id="Film.Autor.al" tvg-name="AL: Film Autor" tvg-logo="http://84.22.62.251:8822/LOGO/film-autor.png" group-title="ALL",AL: Film Autor
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/27
+#EXTINF:-1 tvg-id="Film.Thriller.al" tvg-name="AL: Film Thriller" tvg-logo="http://84.22.62.251:8822/LOGO/film-thriller.png" group-title="ALL",AL: Film Thriller
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/28
+#EXTINF:-1 tvg-id="Film.Komedi.al" tvg-name="AL: Film Komedi" tvg-logo="http://84.22.62.251:8822/LOGO/film-komedi.png" group-title="ALL",AL: Film Komedi
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/29
+#EXTINF:-1 tvg-id="Film.Drame.al" tvg-name="AL: Film Drame" tvg-logo="http://84.22.62.251:8822/LOGO/film-drame.png" group-title="ALL",AL: Film Drame
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/30
+#EXTINF:-1 tvg-id="Max.HD.al" tvg-name="AL: Film MAX HD" tvg-logo="http://84.22.62.251:8822/LOGO/max-hd.png" group-title="ALL",AL: Film MAX HD
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/31
+#EXTINF:-1 tvg-id="Gold.HD.al" tvg-name="AL: Film Gold HD" tvg-logo="http://84.22.62.251:8822/LOGO/gold-hd.png" group-title="ALL",AL: Film Gold HD
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/32
+#EXTINF:-1 tvg-id="EuroFilm.al" tvg-name="AL: EuroFilm" tvg-logo="http://84.22.62.251:8822/LOGO/euro-film.png" group-title="ALL",AL: EuroFilm
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/207
+#EXTINF:-1 tvg-id="Tring.Family.al" tvg-name="AL: Family" tvg-logo="http://84.22.62.251:8822/LOGO/family-hd.png" group-title="ALL",AL: Family
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/208
+#EXTINF:-1 tvg-id="Art Kino 1" tvg-name="AL: ART Kino 1" tvg-logo="http://84.22.62.251:8822/LOGO/art-kino-1.png" group-title="ALL",AL: ART Kino 1
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/33
+#EXTINF:-1 tvg-id="Art Kino 2" tvg-name="AL: ART Kino 2" tvg-logo="http://84.22.62.251:8822/LOGO/art-kino-2.png" group-title="ALL",AL: ART Kino 2
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/34
+#EXTINF:-1 tvg-id="" tvg-name="AL: ART Kino 3" tvg-logo="http://84.22.62.251:8822/LOGO/art-kino-3.png" group-title="ALL",AL: ART Kino 3
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/35
+#EXTINF:-1 tvg-id="Stinet.al" tvg-name="AL: Stinët" tvg-logo="http://84.22.62.251:8822/LOGO/stinet.png" group-title="ALL",AL: Stinët
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/209
+#EXTINF:-1 tvg-id="Prime.TV.al" tvg-name="AL: Prime" tvg-logo="http://84.22.62.251:8822/LOGO/prime.png" group-title="ALL",AL: Prime
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/51
+#EXTINF:-1 tvg-id="Episode.al" tvg-name="AL: Episode" tvg-logo="http://84.22.62.251:8822/LOGO/episode.png" group-title="ALL",AL: Episode
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/52
+#EXTINF:-1 tvg-id="Beat.TV.al" tvg-name="AL: BeatTV" tvg-logo="http://84.22.62.251:8822/LOGO/beat-tv.png" group-title="ALL",AL: BeatTV
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/53
+#EXTINF:-1 tvg-id="Gurmania.al" tvg-name="AL: Gurmania" tvg-logo="http://84.22.62.251:8822/LOGO/guromania.png" group-title="ALL",AL: Gurmania
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/80
+#EXTINF:-1 tvg-id="Tring.Fantasy.al" tvg-name="AL: Tring Fantasy" tvg-logo="http://84.22.62.251:8822/LOGO/tring-fantasy.png" group-title="ALL",AL: Tring Fantasy
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/38
+#EXTINF:-1 tvg-id="Tring.Shqip.al" tvg-name="AL: Tring Shqip" tvg-logo="http://84.22.62.251:8822/LOGO/tring-shqip.png" group-title="ALL",AL: Tring Shqip
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/368
+#EXTINF:-1 tvg-id="Tring.Action.HD.al" tvg-name="AL: Tring Action" tvg-logo="http://84.22.62.251:8822/LOGO/tring-action.png" group-title="ALL",AL: Tring Action
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/39
+#EXTINF:-1 tvg-id="Tring.Super.HD.al" tvg-name="AL: Tring Super" tvg-logo="http://84.22.62.251:8822/LOGO/tring-super.png" group-title="ALL",AL: Tring Super
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/40
+#EXTINF:-1 tvg-id="Tring.Comedy.al" tvg-name="AL: Tring Komedi" tvg-logo="http://84.22.62.251:8822/LOGO/teve-comedy.png" group-title="ALL",AL: Tring Komedi
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/347
+#EXTINF:-1 tvg-id="Tring.Classics.al" tvg-name="AL: Tring Classic" tvg-logo="http://84.22.62.251:8822/LOGO/tring-classic.png" group-title="ALL",AL: Tring Classic
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/367
+#EXTINF:-1 tvg-id="Tring.Collection.al" tvg-name="AL:Tring Collection" tvg-logo="http://84.22.62.251:8822/LOGO/tring-collection.png" group-title="ALL",AL:Tring Collection
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/441
+#EXTINF:-1 tvg-id="Tring.Planet.al" tvg-name="AL: Tring Planet" tvg-logo="http://84.22.62.251:8822/LOGO/tring-planet.png" group-title="ALL",AL: Tring Planet
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/42
+#EXTINF:-1 tvg-id="Neser TV" tvg-name="AL: Tring Smile" tvg-logo="http://84.22.62.251:8822/LOGO/tring-smile.png" group-title="ALL",AL: Tring Smile
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/43
+#EXTINF:-1 tvg-id="Tring.Life.al" tvg-name="AL: Tring Life" tvg-logo="http://84.22.62.251:8822/LOGO/tring-life.png" group-title="ALL",AL: Tring Life
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/44
+#EXTINF:-1 tvg-id="Tring.History.al" tvg-name="AL: Tring History" tvg-logo="http://84.22.62.251:8822/LOGO/tring-history.png" group-title="ALL",AL: Tring History
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/45
+#EXTINF:-1 tvg-id="Tring.World.al" tvg-name="AL: Tring World" tvg-logo="http://84.22.62.251:8822/LOGO/tring-world.png" group-title="ALL",AL: Tring World
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/46
+#EXTINF:-1 tvg-id="Tring.Series.al" tvg-name="AL: Tring Series HD" tvg-logo="http://84.22.62.251:8822/LOGO/tring-series.png" group-title="ALL",AL: Tring Series HD
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/48
+#EXTINF:-1 tvg-id="Living.HD.al" tvg-name="AL: Living" tvg-logo="http://84.22.62.251:8822/LOGO/living-hd.png" group-title="ALL",AL: Living
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/49
+#EXTINF:-1 tvg-id="" tvg-name="AL: DigiGold Film 1" tvg-logo="http://84.22.62.251:8822/LOGO/digi-gold-1.png" group-title="ALL",AL: DigiGold Film 1
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/370
+#EXTINF:-1 tvg-id="" tvg-name="AL: DigiGold Film 2" tvg-logo="http://84.22.62.251:8822/LOGO/digi-gold-2.png" group-title="ALL",AL: DigiGold Film 2
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/371
+#EXTINF:-1 tvg-id="" tvg-name="AL: DigiGold Film 3" tvg-logo="http://84.22.62.251:8822/LOGO/digi-gold-3.png" group-title="ALL",AL: DigiGold Film 3
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/372
+#EXTINF:-1 tvg-id="" tvg-name="AL: Extrem Gold 4" tvg-logo="http://84.22.62.251:8822/LOGO/extremgold-4.png" group-title="ALL",AL: Extrem Gold 4
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/376
+#EXTINF:-1 tvg-id="Kanal.7.HD.lv" tvg-name="AL: 7HD" tvg-logo="http://84.22.62.251:8822/LOGO/7-hd-al.png" group-title="ALL",AL: 7HD
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/185
+#EXTINF:-1 tvg-id="" tvg-name="AL: Cinema 1" tvg-logo="http://84.22.62.251:8822/LOGO/cinema-1-al.png" group-title="ALL",AL: Cinema 1
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/194
+#EXTINF:-1 tvg-id="" tvg-name="AL: Cinema 2" tvg-logo="http://84.22.62.251:8822/LOGO/cinema-2-al.png" group-title="ALL",AL: Cinema 2
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/195
+#EXTINF:-1 tvg-id="" tvg-name="AL: Premiere 1" tvg-logo="http://84.22.62.251:8822/LOGO/premier-1-al.png" group-title="ALL",AL: Premiere 1
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/174
+#EXTINF:-1 tvg-id="" tvg-name="AL: Premiere 2" tvg-logo="http://84.22.62.251:8822/LOGO/premier-2-al.png" group-title="ALL",AL: Premiere 2
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/175
+#EXTINF:-1 tvg-id="" tvg-name="AL: Premiere 3" tvg-logo="http://84.22.62.251:8822/LOGO/premier-3-al.png" group-title="ALL",AL: Premiere 3
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/176
+#EXTINF:-1 tvg-id="" tvg-name="AL: Premiere 4" tvg-logo="http://84.22.62.251:8822/LOGO/premier-4-al.png" group-title="ALL",AL: Premiere 4
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/177
+#EXTINF:-1 tvg-id="" tvg-name="AL:Teve Shqip" tvg-logo="http://84.22.62.251:8822/LOGO/teve-shqip.png" group-title="ALL",AL:Teve Shqip
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/664
+#EXTINF:-1 tvg-id="" tvg-name="AL:Teve Novela" tvg-logo="http://84.22.62.251:8822/LOGO/teve-novela.png" group-title="ALL",AL:Teve Novela
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/665
+#EXTINF:-1 tvg-id="" tvg-name="AL:Teve Drame" tvg-logo="http://84.22.62.251:8822/LOGO/teve-drame.png" group-title="ALL",AL:Teve Drame
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/666
+#EXTINF:-1 tvg-id="" tvg-name="AL:Teve Fantazi" tvg-logo="http://84.22.62.251:8822/LOGO/teve-fantasy.png" group-title="ALL",AL:Teve Fantazi
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/667
+#EXTINF:-1 tvg-id="" tvg-name="AL:Teve Aksion" tvg-logo="http://84.22.62.251:8822/LOGO/teve-aksion.png" group-title="ALL",AL:Teve Aksion
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/668
+#EXTINF:-1 tvg-id="" tvg-name="AL:Teve Kids 1" tvg-logo="http://84.22.62.251:8822/LOGO/teve-kids-1.png" group-title="ALL",AL:Teve Kids 1
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/669
+#EXTINF:-1 tvg-id="" tvg-name="AL:Teve Kids 2" tvg-logo="http://84.22.62.251:8822/LOGO/teve-kids-2.png" group-title="ALL",AL:Teve Kids 2
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/670
+#EXTINF:-1 tvg-id="" tvg-name="AL:TEVE Doku 1" tvg-logo="http://84.22.62.251:8822/LOGO/teve-doku-1.png" group-title="ALL",AL:TEVE Doku 1
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/671
+#EXTINF:-1 tvg-id="" tvg-name="AL:TEVE DOKU 2" tvg-logo="http://84.22.62.251:8822/LOGO/teve-doku-2.png" group-title="ALL",AL:TEVE DOKU 2
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/672
+#EXTINF:-1 tvg-id="" tvg-name="AL: Sky Planet" tvg-logo="http://84.22.62.251:8822/LOGO/sky-planet-al.png" group-title="ALL",AL: Sky Planet
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/55
+#EXTINF:-1 tvg-id="Galaxy.TV.ng" tvg-name="AL: Galaxy HD" tvg-logo="http://84.22.62.251:8822/LOGO/galaxy-hd.png" group-title="ALL",AL: Galaxy HD
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/56
+#EXTINF:-1 tvg-id="" tvg-name="AL: Sky MAX" tvg-logo="http://84.22.62.251:8822/LOGO/sky-max-al.png" group-title="ALL",AL: Sky MAX
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/57
+#EXTINF:-1 tvg-id="" tvg-name="AL: Sky Aksion" tvg-logo="http://84.22.62.251:8822/LOGO/sky-aksion-al.png" group-title="ALL",AL: Sky Aksion
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/58
+#EXTINF:-1 tvg-id="" tvg-name="AL: Sky Komedi" tvg-logo="http://84.22.62.251:8822/LOGO/sky-comedy-al.png" group-title="ALL",AL: Sky Komedi
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/60
+#EXTINF:-1 tvg-id="" tvg-name="AL: Sky Shkenca" tvg-logo="http://84.22.62.251:8822/LOGO/sky-shkenca-al.png" group-title="ALL",AL: Sky Shkenca
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/61
+#EXTINF:-1 tvg-id="Digi Drame" tvg-name="AL: Sky Drame" tvg-logo="http://84.22.62.251:8822/LOGO/sky-drame-al.png" group-title="ALL",AL: Sky Drame
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/62
+#EXTINF:-1 tvg-id="" tvg-name="AL:Sky Shqip" tvg-logo="http://84.22.62.251:8822/LOGO/sky-shqip-al.png" group-title="ALL",AL:Sky Shqip
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/457
+#EXTINF:-1 tvg-id="" tvg-name="AL:Sky Novela" tvg-logo="http://84.22.62.251:8822/LOGO/sky-novela-al.png" group-title="ALL",AL:Sky Novela
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/458
+#EXTINF:-1 tvg-id="" tvg-name="AL: Teve Novela" tvg-logo="http://84.22.62.251:8822/LOGO/teve-novela.png" group-title="ALL",AL: Teve Novela
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/479
+#EXTINF:-1 tvg-id="21.Popullore.al" tvg-name="Al: 21 Popullore" tvg-logo="http://84.22.62.251:8822/LOGO/21-popullore.png" group-title="ALL",Al: 21 Popullore
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/318
+#EXTINF:-1 tvg-id="Zico.TV.al" tvg-name="AL: ZicoTV" tvg-logo="http://84.22.62.251:8822/LOGO/zico-tv.png" group-title="ALL",AL: ZicoTV
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/64
+#EXTINF:-1 tvg-id="On-TV" tvg-name="AL: ON TV" tvg-logo="http://84.22.62.251:8822/LOGO/on-tv.png" group-title="ALL",AL: ON TV
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/65
+#EXTINF:-1 tvg-id="First.Channel.al" tvg-name="AL: FirstTV" tvg-logo="http://84.22.62.251:8822/LOGO/first-channel.png" group-title="ALL",AL: FirstTV
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/66
+#EXTINF:-1 tvg-id="BBF.al" tvg-name="AL: BBF " tvg-logo="http://84.22.62.251:8822/LOGO/bbf.png" group-title="ALL",AL: BBF
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/67
+#EXTINF:-1 tvg-id="Elrodi.al" tvg-name="AL: Elrodi" tvg-logo="http://84.22.62.251:8822/LOGO/elrodi-tv.png" group-title="ALL",AL: Elrodi
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/68
+#EXTINF:-1 tvg-id="Folk.+.al" tvg-name="AL: Folk +" tvg-logo="http://84.22.62.251:8822/LOGO/folk-plus.png" group-title="ALL",AL: Folk +
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/69
+#EXTINF:-1 tvg-id="" tvg-name="AL:OpojaTV" tvg-logo="http://84.22.62.251:8822/LOGO/opoja-tv.png" group-title="ALL",AL:OpojaTV
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/436
+#EXTINF:-1 tvg-id="" tvg-name="AL:AlbSe" tvg-logo="http://84.22.62.251:8822/LOGO/albse.png" group-title="ALL",AL:AlbSe
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/440
+#EXTINF:-1 tvg-id="MTV Live HD" tvg-name="MTV Kosova" tvg-logo="http://84.22.62.251:8822/LOGO/mtv-kosova.png" group-title="ALL",MTV Kosova
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/71
+#EXTINF:-1 tvg-id="Kanali.7.al" tvg-name="AL: Kanali 7" tvg-logo="http://84.22.62.251:8822/LOGO/kanali-7.png" group-title="ALL",AL: Kanali 7
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/63
+#EXTINF:-1 tvg-id="TeleSport" tvg-name="AL: AmolTV" tvg-logo="http://84.22.62.251:8822/LOGO/amol.png" group-title="ALL",AL: AmolTV
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/72
+#EXTINF:-1 tvg-id="" tvg-name="AL: Tv D" tvg-logo="http://84.22.62.251:8822/LOGO/dasma-tv.png" group-title="ALL",AL: Tv D
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/73
+#EXTINF:-1 tvg-id="TV.Llapi.al" tvg-name="AL: TV LLapi" tvg-logo="http://84.22.62.251:8822/LOGO/llapi-tv.png" group-title="ALL",AL: TV LLapi
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/390
+#EXTINF:-1 tvg-id="" tvg-name="AL: ALB Qifteli" tvg-logo="http://84.22.62.251:8822/LOGO/alb-qifteli.png" group-title="ALL",AL: ALB Qifteli
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/77
+#EXTINF:-1 tvg-id="RMCDecouverte.fr" tvg-name="AL:Tëvë Novela" tvg-logo="http://84.22.62.251:8822/LOGO/teve-novela.png" group-title="ALL",AL:Tëvë Novela
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/275
+#EXTINF:-1 tvg-id="TV.Tema.al" tvg-name="AL: TV Tema" tvg-logo="http://84.22.62.251:8822/LOGO/tema-tv.png" group-title="ALL",AL: TV Tema
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/74
+#EXTINF:-1 tvg-id="RTSH.Muzike.al" tvg-name="AL:RTSH Muzik" tvg-logo="http://84.22.62.251:8822/LOGO/rtsh-muzike.png" group-title="ALL",AL:RTSH Muzik
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/301
+#EXTINF:-1 tvg-id="RTSH.24.al" tvg-name="AL: RTSH 24" tvg-logo="http://84.22.62.251:8822/LOGO/rtsh-24.png" group-title="ALL",AL: RTSH 24
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/302
+#EXTINF:-1 tvg-id="RTSH.3.al" tvg-name="AL: RTSH 3" tvg-logo="http://84.22.62.251:8822/LOGO/rtsh-3.png" group-title="ALL",AL: RTSH 3
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/299
+#EXTINF:-1 tvg-id="RTSH.Shqip.al" tvg-name="AL: RTSH Shqip" tvg-logo="http://84.22.62.251:8822/LOGO/rtsh-shqip.png" group-title="ALL",AL: RTSH Shqip
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/193
+#EXTINF:-1 tvg-id="RTK.3.al" tvg-name="AL: RTK3 HD" tvg-logo="http://84.22.62.251:8822/LOGO/rtk-3.png" group-title="ALL",AL: RTK3 HD
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/75
+#EXTINF:-1 tvg-id="RTK.4.al" tvg-name="AL: RTK4" tvg-logo="http://84.22.62.251:8822/LOGO/rtk-4.png" group-title="ALL",AL: RTK4
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/76
+#EXTINF:-1 tvg-id="" tvg-name="AL: Gjurmë Shqipetare" tvg-logo="http://84.22.62.251:8822/LOGO/gjurme-shqipetare.png" group-title="ALL",AL: Gjurmë Shqipetare
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/290
+#EXTINF:-1 tvg-id="ALB.UK.TV.al" tvg-name="AL: ALB UK" tvg-logo="http://84.22.62.251:8822/LOGO/alb-uk.png" group-title="ALL",AL: ALB UK
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/78
+#EXTINF:-1 tvg-id="SuperSport.1.al" tvg-name="AL: Super Sport 1 HD" tvg-logo="http://84.22.62.251:8822/LOGO/supersport-1.png" group-title="ALL",AL: Super Sport 1 HD
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/81
+#EXTINF:-1 tvg-id="SuperSport.2.al" tvg-name="AL: Super Sport 2 HD" tvg-logo="http://84.22.62.251:8822/LOGO/supersport-2.png" group-title="ALL",AL: Super Sport 2 HD
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/82
+#EXTINF:-1 tvg-id="SuperSport.3.al" tvg-name="AL: Super Sport 3 HD" tvg-logo="http://84.22.62.251:8822/LOGO/supersport-3.png" group-title="ALL",AL: Super Sport 3 HD
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/83
+#EXTINF:-1 tvg-id="SuperSport.4.al" tvg-name="AL: Super Sport 4 HD" tvg-logo="http://84.22.62.251:8822/LOGO/supersport-4.png" group-title="ALL",AL: Super Sport 4 HD
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/84
+#EXTINF:-1 tvg-id="SuperSport.5.al" tvg-name="AL: Super Sport 5 HD" tvg-logo="http://84.22.62.251:8822/LOGO/supersport-5.png" group-title="ALL",AL: Super Sport 5 HD
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/326
+#EXTINF:-1 tvg-id="SuperSport.6.al" tvg-name="AL: Super Sport 6 HD" tvg-logo="http://84.22.62.251:8822/LOGO/supersport-6.png" group-title="ALL",AL: Super Sport 6 HD
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/327
+#EXTINF:-1 tvg-id="SuperSport.7.al" tvg-name="AL: Super Sport 7 HD" tvg-logo="http://84.22.62.251:8822/LOGO/supersport-7.png" group-title="ALL",AL: Super Sport 7 HD
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/328
+#EXTINF:-1 tvg-id="KSport 1" tvg-name="AL: SS Kosova 1 HD" tvg-logo="http://84.22.62.251:8822/LOGO/supersport-kosova-1.png" group-title="ALL",AL: SS Kosova 1 HD
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/258
+#EXTINF:-1 tvg-id="" tvg-name="AL: SS Kosova 2 HD" tvg-logo="http://84.22.62.251:8822/LOGO/supersport-kosova-2.png" group-title="ALL",AL: SS Kosova 2 HD
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/329
+#EXTINF:-1 tvg-id="KSport 3" tvg-name="AL: SS Kosova 3 HD" tvg-logo="http://84.22.62.251:8822/LOGO/supersport-kosova-3.png" group-title="ALL",AL: SS Kosova 3 HD
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/259
+#EXTINF:-1 tvg-id="ProSieben" tvg-name="AL: ArtSport 1 HD" tvg-logo="http://84.22.62.251:8822/LOGO/art-sport-1.png" group-title="ALL",AL: ArtSport 1 HD
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/93
+#EXTINF:-1 tvg-id="Art Sport 2" tvg-name="AL: ArtSport 2 HD" tvg-logo="http://84.22.62.251:8822/LOGO/art-sport-2.png" group-title="ALL",AL: ArtSport 2 HD
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/94
+#EXTINF:-1 tvg-id="Art Sport 3" tvg-name="AL: Artsport 3 HD" tvg-logo="http://84.22.62.251:8822/LOGO/art-sport-3.png" group-title="ALL",AL: Artsport 3 HD
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/95
+#EXTINF:-1 tvg-id="Art Sport 4" tvg-name="AL: Artsport 4 HD" tvg-logo="http://84.22.62.251:8822/LOGO/art-sport-4.png" group-title="ALL",AL: Artsport 4 HD
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/322
+#EXTINF:-1 tvg-id="Art Sport 5" tvg-name="AL:Artsport 5 HD" tvg-logo="http://84.22.62.251:8822/LOGO/art-sport-5.png" group-title="ALL",AL:Artsport 5 HD
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/323
+#EXTINF:-1 tvg-id="Tring Sport News HD" tvg-name="AL:Tring Sport News" tvg-logo="http://84.22.62.251:8822/LOGO/tring-sport-news.png" group-title="ALL",AL:Tring Sport News
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/600
+#EXTINF:-1 tvg-id="K-Sport.1.al" tvg-name="AL: Kujtesa Sport 1 HD" tvg-logo="http://84.22.62.251:8822/LOGO/kujtesa-sport-1.png" group-title="ALL",AL: Kujtesa Sport 1 HD
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/90
+#EXTINF:-1 tvg-id="K-Sport.2.al" tvg-name="AL: Kujtesa Sport 2 HD" tvg-logo="http://84.22.62.251:8822/LOGO/kujtesa-sport-2.png" group-title="ALL",AL: Kujtesa Sport 2 HD
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/91
+#EXTINF:-1 tvg-id="K-Sport.3.al" tvg-name="AL: Kujtesa Sport 3 HD" tvg-logo="http://84.22.62.251:8822/LOGO/kujtesa-sport-3.png" group-title="ALL",AL: Kujtesa Sport 3 HD
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/92
+#EXTINF:-1 tvg-id="K-Sport.4.al" tvg-name="AL: Kujtesa Sport 4 HD" tvg-logo="http://84.22.62.251:8822/LOGO/kujtesa-sport-4.png" group-title="ALL",AL: Kujtesa Sport 4 HD
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/97
+#EXTINF:-1 tvg-id="DAZN.1.de" tvg-name="DE: DAZN 1 HD" tvg-logo="http://84.22.62.251:8822/LOGO/dazn1.png" group-title="ALL",DE: DAZN 1 HD
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/100
+#EXTINF:-1 tvg-id="DAZN.2.de" tvg-name="DE: DAZN 2 HD" tvg-logo="http://84.22.62.251:8822/LOGO/dazn2.png" group-title="ALL",DE: DAZN 2 HD
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/101
+#EXTINF:-1 tvg-id="TİVİBU.SPOR.1.tr" tvg-name="TR:TIVIBU Sport 1" tvg-logo="http://84.22.62.251:8822/LOGO/tivibu-spor-1.png" group-title="ALL",TR:TIVIBU Sport 1
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/642
+#EXTINF:-1 tvg-id="TİVİBU.SPOR.2.tr" tvg-name="TR:TIVIBU Sport 2" tvg-logo="http://84.22.62.251:8822/LOGO/tivibu-spor-2.png" group-title="ALL",TR:TIVIBU Sport 2
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/643
+#EXTINF:-1 tvg-id="beIN.SPORTS.1.fr" tvg-name="FR:Bein Sport 1" tvg-logo="http://84.22.62.251:8822/LOGO/bein-sports-1-fr.png" group-title="ALL",FR:Bein Sport 1
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/610
+#EXTINF:-1 tvg-id="beIN.SPORTS.2.fr" tvg-name="FR:Bein Sport 2 " tvg-logo="http://84.22.62.251:8822/LOGO/bein-sports-2-fr.png" group-title="ALL",FR:Bein Sport 2
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/611
+#EXTINF:-1 tvg-id="beIN.SPORTS.3.fr" tvg-name="FR:Bein Sport 3" tvg-logo="http://84.22.62.251:8822/LOGO/bein-sports-3-fr.png" group-title="ALL",FR:Bein Sport 3
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/612
+#EXTINF:-1 tvg-id="" tvg-name="AL JAZEERA" tvg-logo="http://iptv3.kbc.al/logo/ticaribeinsports4.png" group-title="ALL",AL JAZEERA
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/613
+#EXTINF:-1 tvg-id="Eurosport.1.D.ch" tvg-name="Eurosport 1" tvg-logo="http://84.22.62.251:8822/LOGO/euro-sport-1.png" group-title="ALL",Eurosport 1
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/98
+#EXTINF:-1 tvg-id="Eurosport.2.D.ch" tvg-name="Eurosport 2" tvg-logo="http://84.22.62.251:8822/LOGO/euro-sport-2.png" group-title="ALL",Eurosport 2
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/99
+#EXTINF:-1 tvg-id="Sky.Sport.Bundesliga.1.de" tvg-name="DE: Sky Sport Bundesliga 1" tvg-logo="http://84.22.62.251:8822/LOGO/sky-sport-bundesliga-1.png" group-title="ALL",DE: Sky Sport Bundesliga 1
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/128
+#EXTINF:-1 tvg-id="Sky.Sport.Bundesliga.2.de" tvg-name="DE: Sky Sport Bundesliga 2" tvg-logo="http://84.22.62.251:8822/LOGO/sky-sport-bundesliga-2.png" group-title="ALL",DE: Sky Sport Bundesliga 2
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/129
+#EXTINF:-1 tvg-id="Sky.Sport.Bundesliga.3.de" tvg-name="DE: Sky Sport Bundesliga 3" tvg-logo="http://84.22.62.251:8822/LOGO/sky-sport-bundesliga-3.png" group-title="ALL",DE: Sky Sport Bundesliga 3
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/130
+#EXTINF:-1 tvg-id="Sky.Sport.Bundesliga.4.de" tvg-name="DE: Sky Sport Bundesliga 4" tvg-logo="http://84.22.62.251:8822/LOGO/sky-sport-bundesliga-4.png" group-title="ALL",DE: Sky Sport Bundesliga 4
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/131
+#EXTINF:-1 tvg-id="Sky.Sport.Bundesliga.6.de" tvg-name="DE: Sky Sport Bundesliga 6" tvg-logo="http://84.22.62.251:8822/LOGO/sky-sport-bundesliga-6.png" group-title="ALL",DE: Sky Sport Bundesliga 6
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/133
+#EXTINF:-1 tvg-id="Sky.Sport.Bundesliga.5.de" tvg-name="DE: Sky Sport Bundesliga 5" tvg-logo="http://84.22.62.251:8822/LOGO/sky-sport-bundesliga-5.png" group-title="ALL",DE: Sky Sport Bundesliga 5
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/132
+#EXTINF:-1 tvg-id="Sky.Sport.Bundesliga.7.de" tvg-name="DE: Sky Sport Bundesliga 7" tvg-logo="http://84.22.62.251:8822/LOGO/sky-sport-bundesliga-7.png" group-title="ALL",DE: Sky Sport Bundesliga 7
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/134
+#EXTINF:-1 tvg-id="Sky.Sport.Bundesliga.8.de" tvg-name="DE: Sky Sport Bundesliga 8" tvg-logo="http://84.22.62.251:8822/LOGO/sky-sport-bundesliga-8.png" group-title="ALL",DE: Sky Sport Bundesliga 8
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/135
+#EXTINF:-1 tvg-id="Sky.Sport.Bundesliga.9.de" tvg-name="DE: Sky Sport Bundesliga 9" tvg-logo="http://84.22.62.251:8822/LOGO/sky-sport-bundesliga-9.png" group-title="ALL",DE: Sky Sport Bundesliga 9
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/136
+#EXTINF:-1 tvg-id="Sky.Sport.Bundesliga.10.de" tvg-name="DE: Sky Sport Bundesliga10" tvg-logo="http://84.22.62.251:8822/LOGO/sky-sport-bundesliga-10.png" group-title="ALL",DE: Sky Sport Bundesliga 10
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/137
+#EXTINF:-1 tvg-id="Sky.Sport.Austria.pl" tvg-name="DE: Sky Sport Austria" tvg-logo="http://84.22.62.251:8822/LOGO/sky-sport-austria.png" group-title="ALL",DE: Sky Sport Austria
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/127
+#EXTINF:-1 tvg-id="Sky.Sport.1.de" tvg-name="DE: Sky Sport 1 " tvg-logo="http://84.22.62.251:8822/LOGO/sky-sport-1.png" group-title="ALL",DE: Sky Sport 1
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/121
+#EXTINF:-1 tvg-id="Sky.Sport.2.de" tvg-name="DE: Sky Sport 2" tvg-logo="http://84.22.62.251:8822/LOGO/sky-sport-2.png" group-title="ALL",DE: Sky Sport 2
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/122
+#EXTINF:-1 tvg-id="Sky.Sport.3.de" tvg-name="DE: Sky Sport 3" tvg-logo="http://84.22.62.251:8822/LOGO/sky-sport-3.png" group-title="ALL",DE: Sky Sport 3
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/123
+#EXTINF:-1 tvg-id="Sky.Sport.4.de" tvg-name="DE: Sky Sport 4" tvg-logo="http://84.22.62.251:8822/LOGO/sky-sport-4.png" group-title="ALL",DE: Sky Sport 4
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/124
+#EXTINF:-1 tvg-id="Sky.Sport.5.de" tvg-name="DE: Sky Sport 5" tvg-logo="http://84.22.62.251:8822/LOGO/sky-sport-5.png" group-title="ALL",DE: Sky Sport 5
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/125
+#EXTINF:-1 tvg-id="Sky.Sport.6.de" tvg-name="DE: Sky Sport 6" tvg-logo="http://84.22.62.251:8822/LOGO/sky-sport-6.png" group-title="ALL",DE: Sky Sport 6
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/126
+#EXTINF:-1 tvg-id="ESPN.au" tvg-name="NL: FOX Sports 1 " tvg-logo="http://84.22.62.251:8822/LOGO/espn.png" group-title="ALL",NL: FOX Sports 1
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/253
+#EXTINF:-1 tvg-id="ESPN.2.co" tvg-name="NL: ESPN sports 2" tvg-logo="http://84.22.62.251:8822/LOGO/espn-2.png" group-title="ALL",NL: ESPN sports 2
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/254
+#EXTINF:-1 tvg-id="ESPN.4.uy" tvg-name="NL: ESPN Sports 3" tvg-logo="http://84.22.62.251:8822/LOGO/espn-3.png" group-title="ALL",NL: ESPN Sports 3
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/255
+#EXTINF:-1 tvg-id="Deluxe.Music.ch" tvg-name="DE: Delux Music" tvg-logo="http://84.22.62.251:8822/LOGO/deluxe-music.png" group-title="ALL",DE: Delux Music
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/356
+#EXTINF:-1 tvg-id="Toggo.Plus.ch" tvg-name="DE:Toggo" tvg-logo="http://84.22.62.251:8822/LOGO/toggo-plus.png" group-title="ALL",DE:Toggo
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/445
+#EXTINF:-1 tvg-id="Super.RTL.ch" tvg-name="DE: Super RTL" tvg-logo="http://84.22.62.251:8822/LOGO/super-rtl.png" group-title="ALL",DE: Super RTL
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/138
+#EXTINF:-1 tvg-id="Disney.XD.es" tvg-name="DE: Disney Channel" tvg-logo="http://84.22.62.251:8822/LOGO/disney-channel.png" group-title="ALL",DE: Disney Channel
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/633
+#EXTINF:-1 tvg-id="Nickelodeon.ch" tvg-name="DE: Nickelodeon" tvg-logo="http://84.22.62.251:8822/LOGO/nickelodeon.png" group-title="ALL",DE: Nickelodeon
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/590
+#EXTINF:-1 tvg-id="Das.Erste.ch" tvg-name="DE: ARD" tvg-logo="http://84.22.62.251:8822/LOGO/das-erste.png" group-title="ALL",DE: ARD
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/226
+#EXTINF:-1 tvg-id="ZDF.ch" tvg-name="DE: ZDF" tvg-logo="http://84.22.62.251:8822/LOGO/zdf.png" group-title="ALL",DE: ZDF
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/227
+#EXTINF:-1 tvg-id="SAT.1.ch" tvg-name="DE: Sat.1" tvg-logo="http://84.22.62.251:8822/LOGO/sat-1.png" group-title="ALL",DE: Sat.1
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/152
+#EXTINF:-1 tvg-id="RTL" tvg-name="DE: RTL" tvg-logo="http://84.22.62.251:8822/LOGO/rtl.png" group-title="ALL",DE: RTL
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/144
+#EXTINF:-1 tvg-id="RTL.ZWEI.ch" tvg-name="DE: RTL II" tvg-logo="http://84.22.62.251:8822/LOGO/rtl-zwei.png" group-title="ALL",DE: RTL II
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/145
+#EXTINF:-1 tvg-id="ProSieben.ch" tvg-name="DE: ProSieben" tvg-logo="http://84.22.62.251:8822/LOGO/pro-sieben.png" group-title="ALL",DE: ProSieben
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/148
+#EXTINF:-1 tvg-id="ProSieben.MAXX.ch" tvg-name="DE:Prosiben MAX" tvg-logo="http://84.22.62.251:8822/LOGO/pro-sieben-maxx.png" group-title="ALL",DE:Prosiben MAX
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/674
+#EXTINF:-1 tvg-id="VOX.ch" tvg-name="DE: VOX" tvg-logo="http://84.22.62.251:8822/LOGO/vox.png" group-title="ALL",DE: VOX
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/150
+#EXTINF:-1 tvg-id="Kabel.eins.ch" tvg-name="DE: kabel eins" tvg-logo="http://84.22.62.251:8822/LOGO/kabel-eins.png" group-title="ALL",DE: kabel eins
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/146
+#EXTINF:-1 tvg-id="Tagesschau24.ch" tvg-name="DE: Tagesschau 24 " tvg-logo="http://84.22.62.251:8822/LOGO/tagesschau24.png" group-title="ALL",DE: Tagesschau 24
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/335
+#EXTINF:-1 tvg-id="N24.Doku.ch" tvg-name="DE:N24 Doku HD" tvg-logo="http://84.22.62.251:8822/LOGO/n24-doku.png" group-title="ALL",DE:N24 Doku HD
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/637
+#EXTINF:-1 tvg-id="DMAX.ch" tvg-name="DE: DMAX HD" tvg-logo="http://84.22.62.251:8822/LOGO/dmax.png" group-title="ALL",DE: DMAX HD
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/288
+#EXTINF:-1 tvg-id="n-tv.ch" tvg-name="DE: n-tv" tvg-logo="http://84.22.62.251:8822/LOGO/ntv.png" group-title="ALL",DE: n-tv
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/151
+#EXTINF:-1 tvg-id="Nitro.ch" tvg-name="DE: RTL Nitro" tvg-logo="http://84.22.62.251:8822/LOGO/rtl-nitro.png" group-title="ALL",DE: RTL Nitro
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/252
+#EXTINF:-1 tvg-id="kabel.eins.Doku.ch" tvg-name="DE: Kabel 1 Doku" tvg-logo="http://84.22.62.251:8822/LOGO/kabel-eins-doku.png" group-title="ALL",DE: Kabel 1 Doku
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/330
+#EXTINF:-1 tvg-id="History.ch" tvg-name="History" tvg-logo="http://84.22.62.251:8822/LOGO/history.png" group-title="ALL",History
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/169
+#EXTINF:-1 tvg-id="Discovery.Channel.D.ch" tvg-name="DE: Discovery Channel" tvg-logo="http://84.22.62.251:8822/LOGO/discovery-channel.png" group-title="ALL",DE: Discovery Channel
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/315
+#EXTINF:-1 tvg-id="AnimalPlanet.au" tvg-name="DE: Animal Planet" tvg-logo="http://84.22.62.251:8822/LOGO/animal-planet.png" group-title="ALL",DE: Animal Planet
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/236
+#EXTINF:-1 tvg-id="NAT.GEO.WILD.de" tvg-name="DE: Nat Geo Wild" tvg-logo="http://84.22.62.251:8822/LOGO/nat-geo-wild.png" group-title="ALL",DE: Nat Geo Wild
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/170
+#EXTINF:-1 tvg-id="Nat.Geo.HD.de" tvg-name="DE: Nat Geographic HD" tvg-logo="http://84.22.62.251:8822/LOGO/national-geographic.png" group-title="ALL",DE: Nat Geographic HD
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/171
+#EXTINF:-1 tvg-id="kabel.eins.CLASSICS.ch" tvg-name="DE: Kabel Eins Classics" tvg-logo="http://84.22.62.251:8822/LOGO/kabel-eins-classics.png" group-title="ALL",DE: Kabel Eins Classics
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/662
+#EXTINF:-1 tvg-id="13th.Street.ch" tvg-name="DE: 13th Street HD" tvg-logo="http://84.22.62.251:8822/LOGO/13th-street.png" group-title="ALL",DE: 13th Street HD
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/159
+#EXTINF:-1 tvg-id="Sky.Replay.de" tvg-name="Sky Replay HD" tvg-logo="http://84.22.62.251:8822/LOGO/sky-replay.png" group-title="ALL",Sky Replay HD
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/160
+#EXTINF:-1 tvg-id="Warner.TV.Film.ch" tvg-name="Warner Film" tvg-logo="http://84.22.62.251:8822/LOGO/warner-tv-film.png" group-title="ALL",Warner Film
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/702
+#EXTINF:-1 tvg-id="Warner.TV.Serie.ch" tvg-name="Warner Serie" tvg-logo="http://84.22.62.251:8822/LOGO/warner-tv-serie.png" group-title="ALL",Warner Serie
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/167
+#EXTINF:-1 tvg-id="Syfy.D.ch" tvg-name="DE: Syfy " tvg-logo="http://84.22.62.251:8822/LOGO/syfy.png" group-title="ALL",DE: Syfy
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/162
+#EXTINF:-1 tvg-id="Sky.Action.de" tvg-name="DE: Sky Action" tvg-logo="http://84.22.62.251:8822/LOGO/sky-cinema-action.png" group-title="ALL",DE: Sky Action
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/286
+#EXTINF:-1 tvg-id="Sky.Cinema.Classics.de" tvg-name="DE: Sky Cinema Classics" tvg-logo="http://84.22.62.251:8822/LOGO/sky-cinema-classics.png" group-title="ALL",DE: Sky Cinema Classics
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/173
+#EXTINF:-1 tvg-id="Sky.Cinema.Premieren.de" tvg-name="DE:Sky Cinema Premieren" tvg-logo="http://84.22.62.251:8822/LOGO/sky-cinema-premiere.png" group-title="ALL",DE:Sky Cinema Premieren
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/614
+#EXTINF:-1 tvg-id="Sky.Cinema.Highlights.HD.de" tvg-name="DE:Sky Cinema Best ofHits" tvg-logo="http://84.22.62.251:8822/LOGO/sky-cinema-best-of.png" group-title="ALL",DE:Sky Cinema Best of Hits
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/615
+#EXTINF:-1 tvg-id="Motorvision.TV.ch" tvg-name="DE: Motorvision" tvg-logo="http://84.22.62.251:8822/LOGO/motorvision-tv.png" group-title="ALL",DE: Motorvision
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/406
+#EXTINF:-1 tvg-id="TİVİBU.SPOR.3.tr" tvg-name="AL:Ferma VIP 1" tvg-logo="http://84.22.62.251:8822/LOGO/tivibu-spor-3.png" group-title="ALL",AL:Ferma VIP 1
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/644
+#EXTINF:-1 tvg-id="" tvg-name="AL: Ferma Vip2 " tvg-logo="http://84.22.62.251:8822/LOGO/ferma-2.png" group-title="ALL",AL: Ferma Vip2
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/404
+#EXTINF:-1 tvg-id="" tvg-name="AL:BigBrother VIP Albania 1" tvg-logo="http://84.22.62.251:8822/LOGO/bigbrother-1.png" group-title="ALL",AL:BigBrother VIP Albania 1
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/411
+#EXTINF:-1 tvg-id="" tvg-name="AL:BigBrother VIP Albania 2" tvg-logo="http://84.22.62.251:8822/LOGO/bigbrother-2.png" group-title="ALL",AL:BigBrother VIP Albania 2
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/412
+#EXTINF:-1 tvg-id="Terra.HD.al" tvg-name="AL:TerraHD" tvg-logo="http://84.22.62.251:8822/LOGO/terra-hd.png" group-title="ALL",AL:TerraHD
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/456
+#EXTINF:-1 tvg-id="21.Plus.al" tvg-name="AL:21 Plus" tvg-logo="http://84.22.62.251:8822/LOGO/rtv-21-plus.png" group-title="ALL",AL:21 Plus
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/459
+#EXTINF:-1 tvg-id="" tvg-name="AL:TV Fontana" tvg-logo="http://84.22.62.251:8822/LOGO/tv-fontana.png" group-title="ALL",AL:TV Fontana
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/460
+#EXTINF:-1 tvg-id="21.Mix.al" tvg-name="AL:21 Mix" tvg-logo="http://84.22.62.251:8822/LOGO/21-mix.png" group-title="ALL",AL:21 Mix
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/462
+#EXTINF:-1 tvg-id="" tvg-name="AL:TurboChannel" tvg-logo="http://84.22.62.251:8822/LOGO/turbo-channel.png" group-title="ALL",AL:TurboChannel
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/463
+#EXTINF:-1 tvg-id="FashionTV.au" tvg-name="FashionTV" tvg-logo="http://84.22.62.251:8822/LOGO/fashion-tv.png" group-title="ALL",FashionTV
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/465
+#EXTINF:-1 tvg-id="" tvg-name="AL:GameTon" tvg-logo="http://185.222.138.254/logo/gametoon.png" group-title="ALL",AL:GameTon
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/466
+#EXTINF:-1 tvg-id="FilmBox.Premium.cz" tvg-name="AL:FilmBox Premium" tvg-logo="http://84.22.62.251:8822/LOGO/film-box-premium.png" group-title="ALL",AL:FilmBox Premium
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/469
+#EXTINF:-1 tvg-id="Extreme.Sports.ba" tvg-name="AL:Xtream Sport" tvg-logo="http://84.22.62.251:8822/LOGO/xtreame-sport.png" group-title="ALL",AL:Xtream Sport
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/470
+#EXTINF:-1 tvg-id="" tvg-name="AL:Fox" tvg-logo="http://84.22.62.251:8822/LOGO/fox.png" group-title="ALL",AL:Fox
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/471
+#EXTINF:-1 tvg-id="FOX.Crime.bg" tvg-name="AL:FoxCrime" tvg-logo="http://84.22.62.251:8822/LOGO/fox-crime.png" group-title="ALL",AL:FoxCrime
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/472
+#EXTINF:-1 tvg-id="Fox.Life.es" tvg-name="AL:Fox Life" tvg-logo="http://84.22.62.251:8822/LOGO/fox-life.png" group-title="ALL",AL:Fox Life
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/473
+#EXTINF:-1 tvg-id="Star.Plus.TV.al" tvg-name="AL:StarTV" tvg-logo="http://84.22.62.251:8822/LOGO/star-plus-hd.png" group-title="ALL",AL:StarTV
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/474
+#EXTINF:-1 tvg-id="FilmBox.Family.cz" tvg-name="AL:FilmBox Family" tvg-logo="http://84.22.62.251:8822/LOGO/film-box-family.png" group-title="ALL",AL:FilmBox Family
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/475
+#EXTINF:-1 tvg-id="Filmbox.Stars.cz" tvg-name="AL:FilmBox Stars" tvg-logo="http://84.22.62.251:8822/LOGO/film-box-stars.png" group-title="ALL",AL:FilmBox Stars
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/476
+#EXTINF:-1 tvg-id="Filmbox.Extra.bg" tvg-name="AL:FilmBox Extra" tvg-logo="http://84.22.62.251:8822/LOGO/film-box-extra.png" group-title="ALL",AL:FilmBox Extra
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/477
+#EXTINF:-1 tvg-id="Filmbox.Arthouse.cz" tvg-name="AL:FilmBox Arthous" tvg-logo="http://84.22.62.251:8822/LOGO/film-box-arthouse.png" group-title="ALL",AL:FilmBox Arthous
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/478
+#EXTINF:-1 tvg-id="Fax.News.al" tvg-name="AL:Fax News" tvg-logo="http://84.22.62.251:8822/LOGO/fax-news.png" group-title="ALL",AL:Fax News
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/480
+#EXTINF:-1 tvg-id="" tvg-name="MK:MPT2" tvg-logo="http://iptv3.kbc.al/logo2/mpt2.png" group-title="ALL",MK:MPT2
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/482
+#EXTINF:-1 tvg-id="TV.Opinioni.al" tvg-name="AL:OpinionTV" tvg-logo="http://84.22.62.251:8822/LOGO/opinion-tv.png" group-title="ALL",AL:OpinionTV
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/483
+#EXTINF:-1 tvg-id="Balkanika.ba" tvg-name="Ballkanika" tvg-logo="
+http://www.albepg.com/tvlogi/Balkanika.png" group-title="ALL",Ballkanika
+#EXTINF:-1 tvg-id="MTV.au" tvg-name="DE:MTV" tvg-logo="http://84.22.62.251:8822/LOGO/mtv.png" group-title="ALL",DE:MTV
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/487
+#EXTINF:-1 tvg-id="DW.Ger..cy" tvg-name="DE:DW-TV" tvg-logo="http://84.22.62.251:8822/LOGO/deutsche-welle.png" group-title="ALL",DE:DW-TV
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/467
+#EXTINF:-1 tvg-id="MTVHits.au" tvg-name="DE:MTV Hits" tvg-logo="http://84.22.62.251:8822/LOGO/mtv-hits.png" group-title="ALL",DE:MTV Hits
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/488
+#EXTINF:-1 tvg-id="VH1.HD.in" tvg-name="AL:Istogu Channels" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9xMsoyrmR0-8SSy9cuqfyEDtHXNovs2DTyg&s" group-title="ALL",AL:Istogu Channels
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/489
+#EXTINF:-1 tvg-id="MTV.80s.[MTV.80s.(VH1.Classic)].il" tvg-name="DE:VH1 Classic" tvg-logo="http://iptv3.kbc.al/logo2/mtv90er.png" group-title="ALL",DE:VH1 Classic
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/490
+#EXTINF:-1 tvg-id="Euronews.au" tvg-name="Euronews" tvg-logo="http://84.22.62.251:8822/LOGO/euronews-deutsch.png" group-title="ALL",Euronews
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/491
+#EXTINF:-1 tvg-id="France.24.(franz.).de" tvg-name="FR:France24" tvg-logo="http://84.22.62.251:8822/LOGO/france-24.png" group-title="ALL",FR:France24
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/492
+#EXTINF:-1 tvg-id="TRT.World.tr" tvg-name="TR:TRT World" tvg-logo="http://185.222.138.254/logo/trtworld.png" group-title="ALL",TR:TRT World
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/493
+#EXTINF:-1 tvg-id="CineStar.TV..1.HD.(HR).ba" tvg-name="TR: Star TV" tvg-logo="http://84.22.62.251:8822/LOGO/star-tv-tr.png" group-title="ALL",TR: Star TV
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/183
+#EXTINF:-1 tvg-id="B92.ba" tvg-name="SR:B92" tvg-logo="http://iptv3.kbc.al/logo2/b92.png" group-title="ALL",SR:B92
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/439
+#EXTINF:-1 tvg-id="" tvg-name="DE:Positive GOLD" tvg-logo="" group-title="ALL",DE:Positive GOLD
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/529
+#EXTINF:-1 tvg-id="" tvg-name="DE:Suite TV" tvg-logo="" group-title="ALL",DE:Suite TV
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/531
+#EXTINF:-1 tvg-id="360TuneBox.cz" tvg-name="DE:360 TuneBOX" tvg-logo="http://iptv3.kbc.al/logo2/360tunebox.png" group-title="ALL",DE:360 TuneBOX
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/532
+#EXTINF:-1 tvg-id="TRT.Türk.ch" tvg-name="TR:TRT Turk" tvg-logo="http://84.22.62.251:8822/LOGO/trt-turk.png" group-title="ALL",TR:TRT Turk
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/591
+#EXTINF:-1 tvg-id="Show.Turk.al" tvg-name="TR:ShowTurk" tvg-logo="http://84.22.62.251:8822/LOGO/show-turk.png" group-title="ALL",TR:ShowTurk
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/592
+#EXTINF:-1 tvg-id="ATV.(TR).ch" tvg-name="TR:ATV HD" tvg-logo="http://84.22.62.251:8822/LOGO/atv-tv.png" group-title="ALL",TR:ATV HD
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/593
+#EXTINF:-1 tvg-id="AlJazeera.Arabic.net" tvg-name="TR:Kanal 7 Turk" tvg-logo="http://84.22.62.251:8822/LOGO/kanal-7-tr.png" group-title="ALL",TR:Kanal 7 Turk
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/594
+#EXTINF:-1 tvg-id="TV.8.tr" tvg-name="TR:TV 8 HD" tvg-logo="http://84.22.62.251:8822/LOGO/tv8-tr.png" group-title="ALL",TR:TV 8 HD
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/595
+#EXTINF:-1 tvg-id="" tvg-name="TR:Dost TV" tvg-logo="http://84.22.62.251:8822/LOGO/dost-tv-tr.png" group-title="ALL",TR:Dost TV
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/596
+#EXTINF:-1 tvg-id="" tvg-name="TR:Tek Rumeli" tvg-logo="http://84.22.62.251:8822/LOGO/tek-rumeli.png" group-title="ALL",TR:Tek Rumeli
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/597
+#EXTINF:-1 tvg-id="AlJazeera.Arabic.net" tvg-name="TR:Kral TV" tvg-logo="http://84.22.62.251:8822/LOGO/kral-tv.png" group-title="ALL",TR:Kral TV
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/599
+#EXTINF:-1 tvg-id="AlJazeera.Arabic.net" tvg-name="TR:NTV" tvg-logo="http://iptv3.kbc.al/logo1/ntv.png" group-title="ALL",TR:NTV
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/645
+#EXTINF:-1 tvg-id="" tvg-name="AL:ISP Aksion" tvg-logo="http://84.22.62.251:8822/LOGO/isp-aksion.png" group-title="ALL",AL:ISP Aksion
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/681
+#EXTINF:-1 tvg-id="" tvg-name="AL:ISP Comedy" tvg-logo="http://84.22.62.251:8822/LOGO/isp-comedy.png" group-title="ALL",AL:ISP Comedy
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/682
+#EXTINF:-1 tvg-id="" tvg-name="AL:ISP Dokumentar" tvg-logo="http://84.22.62.251:8822/LOGO/isp-dokumentar.png" group-title="ALL",AL:ISP Dokumentar
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/683
+#EXTINF:-1 tvg-id="" tvg-name="AL:ISP Drame" tvg-logo="http://84.22.62.251:8822/LOGO/isp-drame.png" group-title="ALL",AL:ISP Drame
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/684
+#EXTINF:-1 tvg-id="" tvg-name="AL:ISP Film" tvg-logo="http://84.22.62.251:8822/LOGO/isp-film.png" group-title="ALL",AL:ISP Film
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/685
+#EXTINF:-1 tvg-id="" tvg-name="AL:ISP Hits" tvg-logo="http://84.22.62.251:8822/LOGO/isp-hits.png" group-title="ALL",AL:ISP Hits
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/686
+#EXTINF:-1 tvg-id="" tvg-name="AL:ISP Kalamanjt" tvg-logo="http://84.22.62.251:8822/LOGO/isp-kalamajt.png" group-title="ALL",AL:ISP Kalamanjt
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/687
+#EXTINF:-1 tvg-id="" tvg-name="AL:ISP Dokumentar" tvg-logo="http://84.22.62.251:8822/LOGO/isp-dokumentar.png" group-title="ALL",AL:ISP Dokumentar
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/689
+#EXTINF:-1 tvg-id="" tvg-name="AL:ISP Premier" tvg-logo="http://84.22.62.251:8822/LOGO/isp-premiere.png" group-title="ALL",AL:ISP Premier
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/690
+#EXTINF:-1 tvg-id="" tvg-name="AL:ISP Thirller" tvg-logo="http://84.22.62.251:8822/LOGO/isp-thriller.png" group-title="ALL",AL:ISP Thirller
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/691
+#EXTINF:-1 tvg-id="DOKUSAT.de" tvg-name="DE: DokuSat" tvg-logo="http://84.22.62.251:8822/LOGO/dokusat.png" group-title="ALL",DE: DokuSat
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/704
+#EXTINF:-1 tvg-id="5d767ae7b456c8cf265ce922" tvg-name="DE: Pluto Animals" tvg-logo="" group-title="ALL",DE: Pluto Animals
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/706
+#EXTINF:-1 tvg-id="608181d420fc8500075f612a" tvg-name="DE: Pluto Anime" tvg-logo="http://84.22.62.251:8822/LOGO/pluto-anime.png" group-title="ALL",DE: Pluto Anime
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/707
+#EXTINF:-1 tvg-id="5db048f9447d6c0009b8f29d" tvg-name="DE: Pluto Documentaries" tvg-logo="http://84.22.62.251:8822/LOGO/pluto-tv-documentaries.png" group-title="ALL",DE: Pluto Documentaries
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/708
+#EXTINF:-1 tvg-id="5ad9b8551b95267e225e59c1" tvg-name="DE: Pluto Explore" tvg-logo="http://84.22.62.251:8822/LOGO/pluto-tv-explore.png" group-title="ALL",DE: Pluto Explore
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/709
+#EXTINF:-1 tvg-id="5d767b1c126c65d0a307355f" tvg-name="DE: Pluto History" tvg-logo="http://84.22.62.251:8822/LOGO/pluto-tv-history.png" group-title="ALL",DE: Pluto History
+http://iptv3.kbc.al:25461/nazmije.tahiri/NAMHGST4LD/710
+#EXTINF:-1 tvg-id="" tvg-name="The Transporter (2002)" tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/xmuCaJJjGbUns8pwMD7M0C0O1uP.jpg" group-title="",The Transporter (2002)
+http://iptv3.kbc.al:25461/movie/nazmije.tahiri/NAMHGST4LD/712.mp4
